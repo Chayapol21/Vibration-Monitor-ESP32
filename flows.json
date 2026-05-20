@@ -1,0 +1,51 @@
+[
+    {
+        "id": "17bd7c05531d6932",
+        "type": "ui_text",
+        "z": "1a68e2016269c1f6",
+        "group": "c566889149e80475",
+        "order": 0,
+        "width": "4",
+        "height": "6",
+        "name": "",
+        "label": "",
+        "format": "{{msg.payload}}",
+        "layout": "row-spread",
+        "className": "",
+        "style": false,
+        "font": "",
+        "fontSize": 16,
+        "color": "#000000",
+        "x": 730,
+        "y": 80,
+        "wires": []
+    },
+    {
+        "id": "c566889149e80475",
+        "type": "ui_group",
+        "name": "Recent Records",
+        "tab": "3c2e9cb4b7e7b42b",
+        "order": 3,
+        "disp": true,
+        "width": 6,
+        "collapse": false,
+        "className": ""
+    },
+    {
+        "id": "3c2e9cb4b7e7b42b",
+        "type": "ui_tab",
+        "name": "Vibration Monitor",
+        "icon": "dashboard",
+        "order": 2,
+        "disabled": false,
+        "hidden": false
+    },
+    {
+        "id": "c682dad330e8d2a4",
+        "type": "global-config",
+        "env": [],
+        "modules": {
+            "node-red-dashboard": "3.6.6"
+        }
+    }
+]
